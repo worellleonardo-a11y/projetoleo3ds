@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Agenda Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+```
+<div class="dashboard">
+
+    <aside>
+
+        <h2>📅 Minha Agenda</h2>
+
+        <nav>
+            <a onclick="mostrarTela('inicio')">🏠 Início</a>
+            <a onclick="mostrarTela('tarefas')">📝 Tarefas</a>
+            <a onclick="mostrarTela('config')">⚙ Configuração</a>
+        </nav>
+
+    </aside>
+
+    <section class="conteudo">
+
+        <!-- TELA INICIAL -->
+        <div id="inicio" class="tela ativa">
+
+            <h1>🚀 Minha Agenda Digital</h1>
+
+            <h2>Organize suas tarefas de forma inteligente</h2>
+
+            <p>
+                Este aplicativo foi desenvolvido utilizando HTML, CSS e JavaScript.
+                O objetivo é criar uma ferramenta simples para cadastrar,
+                acompanhar e organizar tarefas do dia a dia.
+            </p>
+
+            <div class="info-card">
+                ✔ Cadastro de tarefas
+            </div>
+
+            <div class="info-card">
+                ✔ Interface Dashboard
+            </div>
+
+            <div class="info-card">
+                ✔ Tema claro e escuro
+            </div>
+
+            <div class="info-card">
+                ✔ Armazenamento no navegador
+            </div>
+
+            <p class="link-programacao">
+                🌐
+                <a href="https://www.w3schools.com" target="_blank">
+                    Aprender mais sobre Desenvolvimento Web
+                </a>
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800"
+                alt="Programação"
+                class="imagem-inicio">
+
+        </div>
+
+        <!-- TELA TAREFAS -->
+        <div id="tarefas" class="tela">
+
+            <h1>Minhas Tarefas</h1>
+
+            <input
+                type="text"
+                id="tarefa"
+                placeholder="Digite uma tarefa">
+
+            <button onclick="adicionarTarefa()">
+                ➕ Adicionar tarefa
+            </button>
+
+            <div class="painel-contador">
+                Concluídas:
+                <span id="contadorConcluidas">0</span>
+                de
+                <span id="contadorTotal">0</span>
+            </div>
+
+            <ul id="listaTarefas"></ul>
+
+        </div>
+
+        <!-- TELA CONFIGURAÇÃO -->
+        <div id="config" class="tela">
+
+            <h1>⚙ Configuração</h1>
+
+            <label for="tema">Tema:</label>
+
+            <br><br>
+
+            <select id="tema" onchange="alterarTema()">
+                <option value="claro">Claro</option>
+                <option value="escuro">Escuro</option>
+            </select>
+
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    Desenvolvido por Leonardo Worell
+</footer>
+
+<script src="script.js"></script>
+```
+
+</body>
+</html>

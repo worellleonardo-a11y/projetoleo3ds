@@ -1,0 +1,227 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f2f4f8;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+.dashboard{
+    display:flex;
+    flex:1;
+}
+
+/* MENU LATERAL */
+
+aside{
+    width:250px;
+    background:#1f2937;
+    padding:30px 20px;
+}
+
+aside h2{
+    color:white;
+    margin-bottom:30px;
+    text-align:center;
+}
+
+aside nav{
+    display:flex;
+    flex-direction:column;
+}
+
+aside nav a{
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+aside nav a:hover{
+    background:#374151;
+}
+
+/* CONTEÚDO */
+
+.conteudo{
+    flex:1;
+    padding:40px;
+}
+
+.conteudo h1{
+    color:#1f2937;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0d39b3;
+}
+
+.painel-contador{
+    margin-top:20px;
+    margin-bottom:20px;
+    background:white;
+    padding:15px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+#contadorConcluidas{
+    color:#2563eb;
+}
+
+ul{
+    margin-top:15px;
+}
+
+li{
+    list-style:none;
+    background:#e5e7eb;
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+li:hover{
+    transform:translateX(5px);
+}
+
+li.concluida{
+    text-decoration:line-through;
+    opacity:0.6;
+}
+
+/* TELAS */
+
+.tela{
+    display:none;
+}
+
+.ativa{
+    display:block;
+}
+
+/* CONFIGURAÇÃO */
+
+select{
+    margin-top:10px;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #d1d5db;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    background:white;
+    padding:15px;
+    border-top:1px solid #d1d5db;
+}
+
+/* TEMA ESCURO */
+
+body.escuro{
+    background:#111827;
+    color:white;
+}
+
+body.escuro .conteudo h1{
+    color:white;
+}
+
+body.escuro input{
+    background:#374151;
+    color:white;
+    border:1px solid #555;
+}
+
+body.escuro li{
+    background:#374151;
+    color:white;
+}
+
+body.escuro select{
+    background:#374151;
+    color:white;
+}
+
+body.escuro .painel-contador{
+    background:#374151;
+    color:white;
+}
+
+body.escuro footer{
+    background:#1f2937;
+    color:white;
+    border-top:none;
+}
+
+.info-card{
+    background:#e5e7eb;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+    font-size:18px;
+}
+
+.link-programacao{
+    margin:20px 0;
+}
+
+.link-programacao a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:bold;
+}
+
+.link-programacao a:hover{
+    text-decoration:underline;
+}
+
+.imagem-inicio{
+    width:100%;
+    max-width:500px;
+    margin-top:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+body.escuro .info-card{
+    background:#374151;
+    color:white;
+}
+
+body.escuro .link-programacao a{
+    color:#60a5fa;
+}
